@@ -24,10 +24,8 @@ Configuring ts-disc-control has several required parameters and a  few optional 
 | discord       | loginUrl           |                  | Yes      | Use this with the clientBaseUrl to set the path on your website your client will start at if you can't redirect from the base url (Advanced Configuration) |
 ```
 {
-  "database": {
-    "sqlite": {
-      "filename": "database.sqlite"
-    }
+  "sqlite": {
+    "filename": "database.sqlite"
   },
   "discord": {
     "token": "",
