@@ -50,6 +50,6 @@ Configuring ts-disc-control has several required parameters and a  few optional 
     "baseUrl": "",
     "clientBaseUrl": "",
     "oAuthRedirect": "/redirect",
-    "loginUrl": "/bot/login"
+    "loginUrl": "/login"
   }
 }```
