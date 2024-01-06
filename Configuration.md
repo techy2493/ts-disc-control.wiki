@@ -47,8 +47,8 @@ Configuring ts-disc-control has several required parameters and a  few optional 
   },
   "web": {
     "port": 8090,
-    "baseUrl": "https://bot.techy.systems",
-    "clientBaseUrl": "http://bot.techy.systems",
+    "baseUrl": "",
+    "clientBaseUrl": "",
     "oAuthRedirect": "/redirect",
     "loginUrl": "/bot/login"
   }
