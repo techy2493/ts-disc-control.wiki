@@ -9,13 +9,16 @@ Configuring ts-disc-control has several required parameters and a  few optional 
 | discord       | guild              |                  | yes      | The discord server Id (enable developer mode in discord client and right click server and copy id) |
 | discord       | clientID           |                  | yes      | The OAuth ClientID for your bot from the discord developer poral |
 | discord       | clientSecret       |                  | yes      | The OAuth ClientSecret for your bot the discord developer poral |
-| teamspeak     | host               | | Yes            |          ||
-| teamspeak     | queryport          | | Yes            |          ||
-| teamspeak     | virtualServerId    | | Yes            |          ||
-| teamspeak     | username           | | Yes            |          ||
-| teamspeak     | password           | | Yes            |          ||
+| teamspeak     | host               |                  | Yes      |          |
+| teamspeak     | queryport          |                  | Yes      |          |
+| teamspeak     | virtualServerId    |                  | Yes      |          |
+| teamspeak     | username           |                  | Yes      |          |
+| teamspeak     | password           |                  | Yes      |          |
 | teamspeak     | welcomeMessageText | Hello! You seem to be new here. Please connect your discord account by logging in with the link below. | No             |          ||
-
+|               |                    |                  | No       |          |
+|               |                    |                  | No       |          |
+|               |                    |                  | No       |          |
+|               |                    |                  | No       |          |
 ```
 {
   "database": {
