@@ -31,7 +31,7 @@ Configuring ts-disc-control has several required parameters and a  few optional 
     "token": "",
     "guild": "",
     "clientID": "",
-    "clientSecret": ""
+    "clientSecret": "",
     "useOAuth": false,
     "commandChannelName": "bot-commands"
   },
